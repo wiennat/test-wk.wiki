@@ -1,2 +1,1 @@
-Welcome to the test-wk wikiใใใ
-gaadg
+Welcome to the test-wk.
